@@ -38,7 +38,7 @@ const Pricing = () => {
             items: ["Pueden ser realizados una vez por semana o cada 15 días (máximo)."],
         },
         {
-            nombre: "Pack 3 controles",
+            nombre: "Pack 4 controles",
             precio: "$4.000",
             descripcion: "Cuatro (4) controles posteriores al Pack inicio.",
             items: ["Pueden ser realizados en un máximo de 2 meses."],
